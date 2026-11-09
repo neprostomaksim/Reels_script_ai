@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# работа участника — личное, не для общего репозитория
+input/*
+!input/README.md
+plans/*
+!plans/.gitkeep
+scripts/*
+!scripts/.gitkeep

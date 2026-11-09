@@ -1,0 +1,4 @@
+yt-dlp
+faster-whisper
+# PyAV 19 убрал аргумент, который использует faster-whisper 1.2
+av<19
