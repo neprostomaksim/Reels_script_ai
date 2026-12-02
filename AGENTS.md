@@ -17,7 +17,9 @@
 ```
 profile.md                       ПРОФИЛЬ — бизнес, клиенты, голос, ролики, «Мои правила» (пишешь ты при настройке)
 .agents/skills/reels-script/     скилл: SKILL.md + references/ (setup, playbook, plan, remix, script)
-tools/transcribe.py              ролик по ссылке или файлу → текст речи (сам ставит зависимости в .venv)
+tools/watch.py                   просмотр ролика: скачать по ссылке → кадры + речь (ярлык на скрипт внутри скилла)
+.agents/skills/reels-script/tools/watch.py   сам скрипт — лежит в скилле, чтобы работал и в облаке ChatGPT
+tools/transcribe.py              старый вариант: только текст речи
 input/                           скачанные ролики-основы и их расшифровки
 plans/                           контент-планы
 scripts/                         готовые сценарии
